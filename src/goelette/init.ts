@@ -42,12 +42,6 @@ export function initGoelette() {
     },{rootMargin:'-140px 0px -65% 0px'});
     groupes.forEach(function(g){obsC.observe(g);});
   }
-  var boissons=document.getElementById('m-boissons');
-  chips.forEach(function(c){
-    if(c.getAttribute('href')==='#m-boissons'){
-      c.addEventListener('click',function(){ if(boissons) boissons.open=true; });
-    }
-  });
 
   /* Agrandissement des visuels de la carte */
   var lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');

@@ -2,13 +2,13 @@
   "@context": "https://schema.org",
   "@type": "Restaurant",
   "name": "La Goëlette",
-  "description": "Brasserie familiale au cœur de L'Aiguillon-sur-Mer, en Vendée : huîtres n°3 de L'Aiguillon, moules de bouchot, poissons, viandes, Goëlette Burger, salades et menu du midi. Terrasse.",
+  "description": "Brasserie familiale au cœur de L'Aiguillon-sur-Mer, en Vendée : huîtres n°3 de L'Aiguillon, noix de Saint-Jacques, poissons, viandes, burgers, salades gourmandes, desserts maison, menu du jour et menu escale gourmande.",
   "url": "https://www.restaurantlagoelette.fr",
   "logo": "https://www.restaurantlagoelette.fr/favicon.ico",
   "sameAs": [
-  "https://www.instagram.com/lagoelette.aiguillon",
-  "https://www.facebook.com/lagoelette85/?locale=fr_FR"
-],
+    "https://www.instagram.com/lagoelette.aiguillon",
+    "https://www.facebook.com/lagoelette85/?locale=fr_FR"
+  ],
   "telephone": "+33251276488",
   "priceRange": "€€",
   "currenciesAccepted": "EUR",
@@ -21,56 +21,451 @@
     "addressCountry": "FR"
   },
   "geo": {
-  "@type": "GeoCoordinates",
-  "latitude": 46.3344722,
-  "longitude": -1.3070833
-},
-  "servesCuisine": ["Française", "Brasserie", "Fruits de mer", "Poissons", "Burgers"],
-  "areaServed": ["L'Aiguillon-sur-Mer", "L'Aiguillon-la-Presqu'île", "La Faute-sur-Mer", "Vendée"],
+    "@type": "GeoCoordinates",
+    "latitude": 46.3344722,
+    "longitude": -1.3070833
+  },
+  "servesCuisine": [
+    "Française",
+    "Brasserie",
+    "Fruits de mer",
+    "Poissons",
+    "Burgers"
+  ],
+  "areaServed": [
+    "L'Aiguillon-sur-Mer",
+    "L'Aiguillon-la-Presqu'île",
+    "La Faute-sur-Mer",
+    "Vendée"
+  ],
   "acceptsReservations": "https://book.squareup.com/appointments/ikwme6p7e06f9h/location/LJPKCPFFXM5QF/services",
   "openingHoursSpecification": [
-    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "09:00", "closes": "17:00" }
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": [
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+        "Saturday"
+      ],
+      "opens": "09:00",
+      "closes": "17:00"
+    }
   ],
   "hasMenu": {
     "@type": "Menu",
-    "name": "Carte de La Goëlette",
+    "name": "Carte d'hiver de La Goëlette",
     "hasMenuSection": [
-      { "@type": "MenuSection", "name": "À partager", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Planche de charcuterie", "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Planche de fromage", "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Trio de rillettes de la mer", "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Huîtres n°3 de L'Aiguillon, perles de yuzu", "offers": { "@type": "Offer", "price": "12.90", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Entrées", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Terrine de campagne", "offers": { "@type": "Offer", "price": "5.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Coquille Saint-Jacques à la bretonne", "offers": { "@type": "Offer", "price": "6.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Tartare de saumon, gelée de citron", "offers": { "@type": "Offer", "price": "8.90", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Salade & végétal", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Salade César, volaille, parmesan, croûtons, œuf poché", "offers": { "@type": "Offer", "price": "16.20", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Salade burrata, tomates, basilic", "offers": { "@type": "Offer", "price": "16.20", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Salade saumon, citron, ciboulette, crème chantilly", "offers": { "@type": "Offer", "price": "17.20", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Poissons", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Pavé de saumon, sauce beurre blanc, riz", "offers": { "@type": "Offer", "price": "20.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Filet de limande meunière, écrasé de pomme de terre à l'huile d'olive", "offers": { "@type": "Offer", "price": "15.90", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Moules", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Moules de bouchot, marinière traditionnelle au vin blanc, échalotes et persil, frites", "offers": { "@type": "Offer", "price": "15.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Moules au chorizo, sauce tomate légèrement épicée, frites", "offers": { "@type": "Offer", "price": "17.90", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Viandes", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Bavette d'aloyau grillée, beurre d'échalotes, frites, salade", "offers": { "@type": "Offer", "price": "19.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Goëlette Burger, frites", "offers": { "@type": "Offer", "price": "15.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Andouillette ficelle artisanale de Bretagne, sauce moutarde à l'ancienne, frites", "offers": { "@type": "Offer", "price": "22.90", "priceCurrency": "EUR" } },
-        { "@type": "MenuItem", "name": "Filet de bœuf et son jus de viande, écrasé de pommes de terre", "offers": { "@type": "Offer", "price": "26.90", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Menu du midi", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Entrée à l'ardoise, plat à l'ardoise, café mignardises", "offers": { "@type": "Offer", "price": "20.50", "priceCurrency": "EUR" } }
-      ]},
-      { "@type": "MenuSection", "name": "Menu enfant", "hasMenuItem": [
-        { "@type": "MenuItem", "name": "Menu enfant jusqu'à 12 ans", "offers": { "@type": "Offer", "price": "9.90", "priceCurrency": "EUR" } }
-      ]}
+      {
+        "@type": "MenuSection",
+        "name": "Entrées",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Le foie gras & son chutney",
+            "offers": {
+              "@type": "Offer",
+              "price": "10.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "La noix de Saint-Jacques à la bretonne, fondue de poireaux",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.90",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Le velouté maison",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Nos 6 huîtres n°3 de L'Aiguillon",
+            "offers": {
+              "@type": "Offer",
+              "price": "9.90",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Salades gourmandes",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "La salade César",
+            "offers": {
+              "@type": "Offer",
+              "price": "16.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "La salade montagnarde",
+            "offers": {
+              "@type": "Offer",
+              "price": "17.50",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Poissons",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Le saumon, beurre blanc",
+            "offers": {
+              "@type": "Offer",
+              "price": "20.90",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "La limande façon meunière",
+            "offers": {
+              "@type": "Offer",
+              "price": "16.50",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Viandes",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "L'andouillette artisanale",
+            "offers": {
+              "@type": "Offer",
+              "price": "22.90",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "La bavette d'aloyau, beurre échalotes",
+            "offers": {
+              "@type": "Offer",
+              "price": "20.90",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Burgers",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Le burger montagnard",
+            "offers": {
+              "@type": "Offer",
+              "price": "17.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Le burger cheese",
+            "offers": {
+              "@type": "Offer",
+              "price": "15.90",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Incontournables",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Le croque-madame de la Goëlette",
+            "offers": {
+              "@type": "Offer",
+              "price": "15.90",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Le camembert rôti au four",
+            "offers": {
+              "@type": "Offer",
+              "price": "20.90",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Menus",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Menu du jour (midi) : entrée + plat ou plat + dessert",
+            "offers": {
+              "@type": "Offer",
+              "price": "20.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Menu escale gourmande : entrée, plat et dessert au choix",
+            "offers": {
+              "@type": "Offer",
+              "price": "27.50",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Desserts",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Coulant au chocolat",
+            "offers": {
+              "@type": "Offer",
+              "price": "8.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Profiteroles glacées maison",
+            "offers": {
+              "@type": "Offer",
+              "price": "8.80",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Nougat glacé artisanal",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.20",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Café / thé gourmand",
+            "offers": {
+              "@type": "Offer",
+              "price": "8.20",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Île flottante",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.90",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Crêpes gourmandes",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Crêpe sucre",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crêpe confiture",
+            "offers": {
+              "@type": "Offer",
+              "price": "3.80",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crêpe Nutella",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crêpe banana",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.20",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Glaces & coupes glacées",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Coupe 2 boules",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.80",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Coupe 3 boules",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.30",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Dame blanche",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Liégeois chocolat, café ou caramel",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.50",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Colonel",
+            "offers": {
+              "@type": "Offer",
+              "price": "8.50",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      },
+      {
+        "@type": "MenuSection",
+        "name": "Vins au verre",
+        "hasMenuItem": [
+          {
+            "@type": "MenuItem",
+            "name": "Isula Cara, Corse (rosé)",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Colombelle, Gascogne (blanc)",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Quincy, Loire (blanc)",
+            "offers": {
+              "@type": "Offer",
+              "price": "5.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Hautes-Côtes de Beaune, Bourgogne (blanc)",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Coteaux du Layon, Loire (blanc)",
+            "offers": {
+              "@type": "Offer",
+              "price": "7.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Saumur-Champigny, Loire (rouge)",
+            "offers": {
+              "@type": "Offer",
+              "price": "4.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Crozes-Hermitage, Rhône (rouge)",
+            "offers": {
+              "@type": "Offer",
+              "price": "5.00",
+              "priceCurrency": "EUR"
+            }
+          },
+          {
+            "@type": "MenuItem",
+            "name": "Héritage Le Bosq, Bordeaux (rouge)",
+            "offers": {
+              "@type": "Offer",
+              "price": "6.00",
+              "priceCurrency": "EUR"
+            }
+          }
+        ]
+      }
     ]
   }
 }

@@ -8,9 +8,9 @@ import "@/goelette/goelette.css";
 const TITLE =
   "La Goëlette — Restaurant & brasserie à L'Aiguillon-sur-Mer (Vendée)";
 const DESCRIPTION =
-  "La Goëlette, brasserie familiale au cœur de L'Aiguillon-sur-Mer : huîtres n°3 de L'Aiguillon, moules de bouchot marinière, poissons, viandes, Goëlette Burger, menu du midi à 20,50 €. Terrasse. Réservation au 02 51 27 64 88.";
+  "La Goëlette, brasserie familiale au cœur de L'Aiguillon-sur-Mer : huîtres n°3 de L'Aiguillon, noix de Saint-Jacques, poissons, viandes, burgers, camembert rôti, desserts maison, menu du jour à 20,50 €. Réservation au 02 51 27 64 88.";
 const OG_DESCRIPTION =
-  "Une escale gourmande au cœur de L'Aiguillon-sur-Mer. Huîtres, moules de bouchot, poissons, viandes, burgers. Terrasse et ambiance familiale.";
+  "Une escale gourmande au cœur de L'Aiguillon-sur-Mer. Huîtres, Saint-Jacques, poissons, viandes, burgers et desserts maison. Ambiance familiale.";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -29,7 +29,7 @@ export const Route = createFileRoute("/")({
       },
       { property: "og:description", content: OG_DESCRIPTION },
       { name: "twitter:card", content: "summary_large_image" },
-      { name: "theme-color", content: "#1C3A2C" },
+      { name: "theme-color", content: "#131B41" },
     ],
     links: [
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
