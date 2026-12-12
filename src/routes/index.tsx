@@ -8,7 +8,7 @@ import "@/goelette/goelette.css";
 const TITLE =
   "La Goëlette — Restaurant & brasserie à L'Aiguillon-sur-Mer (Vendée)";
 const DESCRIPTION =
-  "La Goëlette, brasserie familiale au cœur de L'Aiguillon-sur-Mer : huîtres n°3 de L'Aiguillon, noix de Saint-Jacques, poissons, viandes, burgers, camembert rôti, desserts maison, menu du jour à 20,50 €. Réservation au 02 51 27 64 88.";
+  "La Goëlette, brasserie familiale au cœur de L'Aiguillon-sur-Mer : huîtres n°3 de L'Aiguillon, noix de Saint-Jacques, poissons, viandes, burgers, camembert rôti, desserts maison, menu du jour à 19,90 €. Réservation au 02 51 27 64 88.";
 const OG_DESCRIPTION =
   "Une escale gourmande au cœur de L'Aiguillon-sur-Mer. Huîtres, Saint-Jacques, poissons, viandes, burgers et desserts maison. Ambiance familiale.";
 

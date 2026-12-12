@@ -229,7 +229,7 @@
             "name": "Menu du jour (midi) : entrée + plat ou plat + dessert",
             "offers": {
               "@type": "Offer",
-              "price": "20.50",
+              "price": "19.90",
               "priceCurrency": "EUR"
             }
           },
